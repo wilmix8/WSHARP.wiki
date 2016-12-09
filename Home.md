@@ -4,8 +4,7 @@ Welcome to the WSHARP wiki!
 
 # WSHARP
 =========
-WSHARP  (W#) Programming  language is  used   for software  development  and  Remote Webapplication it  is   invented   by   wilmix jemin  j  at JDollar and  C# at year   2016  and   it  is better than CDollar.
-
+WSHARP  (W#) Programming  language is  used   for software  development  and  Remote Webapplication it  is   invented   by   wilmix jemin  j  at WEB and  C# at year   2016 
 
 SYNTAX:
 =======
@@ -85,4 +84,4 @@ and can  be  used  with JAS,JDollar,cweb  with mobile  and wallet  Remotewebappl
 
 EE)  WSHARP  also  behaves like   Core  JAVA.  but it's   class  file  is  different  from  java.
 
-FF)  WSHARP  also  behaves  like CDollar.
+
