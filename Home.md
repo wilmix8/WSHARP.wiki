@@ -80,7 +80,7 @@ CC)  WSHARP  is   used  like  C#  in   contructing  GUI  eg)  C#  Bank  form app
 
 DD)  WSHARP  is  used  as   Encapsulating  business  logic, database  connection,Important  part  of  program
 
-and can  be  used  with JAS,JDollar,cweb  with mobile  and wallet  Remotewebapplication.
+and can  be  used  with JAS,WEB,cweb  with mobile  and wallet  Remotewebapplication.
 
 EE)  WSHARP  also  behaves like   Core  JAVA.  but it's   class  file  is  different  from  java.
 
